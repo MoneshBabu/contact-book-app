@@ -1,0 +1,6 @@
+node_modules
+dist
+/.cache
+.env
+server/data/contacts.db
+.DS_Store
